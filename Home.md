@@ -3,3 +3,4 @@ MaxiLib is a custom library mod used in Max094Reikeb's mods. Only Forge for now,
 
 # Links
 CurseForge: [https://www.curseforge.com/minecraft/mc-mods/maxilib](https://www.curseforge.com/minecraft/mc-mods/maxilib)
+Wiki: [https://max094reikeb.gitbook.io/maxilib/](https://max094reikeb.gitbook.io/maxilib/)
